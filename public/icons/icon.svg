@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Nirzor Clipboard Vault">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="board" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#16263b"/>
+      <stop offset="100%" stop-color="#111d2e"/>
+    </linearGradient>
+    <linearGradient id="clasp" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="492" height="492" rx="108" fill="url(#bg)"/>
+  <circle cx="256" cy="261" r="174" fill="none" stroke="#5eead4" stroke-opacity="0.14" stroke-width="26"/>
+  <rect x="136" y="128" width="240" height="292" rx="28" fill="url(#board)" stroke="#2dd4bf" stroke-width="14"/>
+  <rect x="197" y="100" width="118" height="52" rx="26" fill="url(#clasp)"/>
+  <rect x="234" y="119" width="44" height="14" rx="7" fill="#0f172a" fill-opacity="0.85"/>
+  <path d="M227 235 v-12 a29 29 0 0 1 58 0 v12" fill="none" stroke="#5eead4" stroke-width="13" stroke-linecap="round"/>
+  <rect x="207" y="224" width="98" height="70" rx="12" fill="#5eead4"/>
+  <circle cx="256" cy="253" r="9" fill="#0f172a"/>
+  <rect x="251.5" y="255" width="9" height="20" rx="4" fill="#0f172a"/>
+  <rect x="189" y="324" width="134" height="16" rx="8" fill="#e2e8f0" fill-opacity="0.94"/>
+  <rect x="189" y="357" width="88" height="16" rx="8" fill="#2dd4bf" fill-opacity="0.85"/>
+  <circle cx="308" cy="365" r="9" fill="#e2e8f0" fill-opacity="0.90"/>
+</svg>

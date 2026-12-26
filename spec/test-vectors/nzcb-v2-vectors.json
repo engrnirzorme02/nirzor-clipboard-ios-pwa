@@ -1,0 +1,225 @@
+{
+  "specVersion": "NZCB-v2",
+  "checksumAlgorithm": "SHA-256-JCS-V1",
+  "note": "Synthetic deterministic cross-platform test vectors (zero personal data). NEVER reuse salt/iv values in production.",
+  "vectors": {
+    "vector1_full_v2_ascii_600k": {
+      "description": "Full schemaVersion 2 backup JSON with Bengali, emoji, quotes, backslashes, newlines, URL, nulls, OTP sensitive clip, and expiresAt.",
+      "passphrase": "NirzorTestPass-2026!",
+      "iterations": 600000,
+      "saltHex": "000102030405060708090a0b0c0d0e0f",
+      "ivHex": "101112131415161718191a1b",
+      "headerHex": "4e5a43420201000927c0000102030405060708090a0b0c0d0e0f101112131415161718191a1b",
+      "canonicalJson": "{\"app\":\"NIRZOR Clipboard Studio\",\"categories\":[{\"colorHex\":\"#0284C7\",\"createdAt\":0,\"id\":\"link\",\"name\":\"Link\"},{\"colorHex\":\"#DC2626\",\"createdAt\":0,\"id\":\"otp\",\"name\":\"OTP\"}],\"categoryCount\":2,\"checksumAlgorithm\":\"SHA-256-JCS-V1\",\"clipCount\":2,\"clips\":[{\"archived\":false,\"categoryId\":\"link\",\"createdAt\":1766620000000,\"expiresAt\":null,\"id\":\"11111111-1111-4111-8111-111111111111\",\"normalizedHash\":\"1d54003a34d8ca9aa6341e0aaeb4fe7a0a0b991fa4143af6425eed00cb4b6502\",\"pinned\":true,\"sensitivity\":\"NORMAL\",\"shortCode\":\"CLP-11111\",\"source\":\"SHARE_INTENT\",\"syncState\":\"LOCAL_ONLY\",\"tags\":[\"বাংলা\",\"test\"],\"text\":\"বাংলা লেখা 🐟\\n\\\"quoted\\\" path\\\\to\\\\file\\nhttps://example.com/a?b=1\",\"title\":\"বাংলা লেখা 🐟\",\"updatedAt\":1766620100000},{\"archived\":false,\"categoryId\":\"otp\",\"createdAt\":1766620200000,\"expiresAt\":1766620800000,\"id\":\"22222222-2222-4222-8222-222222222222\",\"normalizedHash\":\"90a1cf3e78055c31ceb74169f807cbaf11b786b1686c017b7b96a40505e30d5d\",\"pinned\":false,\"sensitivity\":\"SENSITIVE\",\"shortCode\":\"CLP-22222\",\"source\":\"CLIPBOARD\",\"syncState\":\"LOCAL_ONLY\",\"tags\":[\"otp\"],\"text\":\"আপনার ওটিপি ৪৮২৯১০ — কাউকে শেয়ার করবেন না\",\"title\":null,\"updatedAt\":1766620200000}],\"exportedAt\":1766620800000,\"metadata\":{\"appVersion\":\"1.0.0\",\"encryptionEnvelope\":\"NZCB-v2-PBKDF2-SHA256-AES256GCM\",\"locale\":\"bn\",\"platform\":\"ios-pwa\"},\"noteCount\":1,\"notes\":[{\"archived\":false,\"content\":\"Line 1\\nLine 2\\\\end\",\"createdAt\":1766620300000,\"expiresAt\":null,\"id\":\"33333333-3333-4333-8333-333333333333\",\"pinned\":false,\"sourceClipId\":\"11111111-1111-4111-8111-111111111111\",\"tags\":[\"note\",\"বাংলা\"],\"title\":\"Test Note / নোট\",\"updatedAt\":1766620400000}],\"schemaVersion\":2,\"tagCount\":2,\"tags\":[{\"colorHex\":\"#0D9488\",\"createdAt\":1766620000000,\"id\":\"44444444-4444-4444-8444-444444444444\",\"name\":\"বাংলা\"},{\"colorHex\":\"#DC2626\",\"createdAt\":1766620000000,\"id\":\"55555555-5555-4555-8555-555555555555\",\"name\":\"otp\"}]}",
+      "checksum": "053fbb5b016a599ae5e6c80433e783592cafa85692fc09be1985de66f779a3d4",
+      "payload": {
+        "schemaVersion": 2,
+        "app": "NIRZOR Clipboard Studio",
+        "exportedAt": 1766620800000,
+        "checksumAlgorithm": "SHA-256-JCS-V1",
+        "clipCount": 2,
+        "noteCount": 1,
+        "tagCount": 2,
+        "categoryCount": 2,
+        "clips": [
+          {
+            "id": "11111111-1111-4111-8111-111111111111",
+            "shortCode": "CLP-11111",
+            "text": "বাংলা লেখা 🐟\n\"quoted\" path\\to\\file\nhttps://example.com/a?b=1",
+            "normalizedHash": "1d54003a34d8ca9aa6341e0aaeb4fe7a0a0b991fa4143af6425eed00cb4b6502",
+            "title": "বাংলা লেখা 🐟",
+            "tags": [
+              "বাংলা",
+              "test"
+            ],
+            "categoryId": "link",
+            "source": "SHARE_INTENT",
+            "createdAt": 1766620000000,
+            "updatedAt": 1766620100000,
+            "pinned": true,
+            "archived": false,
+            "sensitivity": "NORMAL",
+            "syncState": "LOCAL_ONLY",
+            "expiresAt": null
+          },
+          {
+            "id": "22222222-2222-4222-8222-222222222222",
+            "shortCode": "CLP-22222",
+            "text": "আপনার ওটিপি ৪৮২৯১০ — কাউকে শেয়ার করবেন না",
+            "normalizedHash": "90a1cf3e78055c31ceb74169f807cbaf11b786b1686c017b7b96a40505e30d5d",
+            "title": null,
+            "tags": [
+              "otp"
+            ],
+            "categoryId": "otp",
+            "source": "CLIPBOARD",
+            "createdAt": 1766620200000,
+            "updatedAt": 1766620200000,
+            "pinned": false,
+            "archived": false,
+            "sensitivity": "SENSITIVE",
+            "syncState": "LOCAL_ONLY",
+            "expiresAt": 1766620800000
+          }
+        ],
+        "notes": [
+          {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "title": "Test Note / নোট",
+            "content": "Line 1\nLine 2\\end",
+            "tags": [
+              "note",
+              "বাংলা"
+            ],
+            "sourceClipId": "11111111-1111-4111-8111-111111111111",
+            "createdAt": 1766620300000,
+            "updatedAt": 1766620400000,
+            "pinned": false,
+            "archived": false,
+            "expiresAt": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "44444444-4444-4444-8444-444444444444",
+            "name": "বাংলা",
+            "colorHex": "#0D9488",
+            "createdAt": 1766620000000
+          },
+          {
+            "id": "55555555-5555-4555-8555-555555555555",
+            "name": "otp",
+            "colorHex": "#DC2626",
+            "createdAt": 1766620000000
+          }
+        ],
+        "categories": [
+          {
+            "id": "link",
+            "name": "Link",
+            "colorHex": "#0284C7",
+            "createdAt": 0
+          },
+          {
+            "id": "otp",
+            "name": "OTP",
+            "colorHex": "#DC2626",
+            "createdAt": 0
+          }
+        ],
+        "metadata": {
+          "platform": "ios-pwa",
+          "appVersion": "1.0.0",
+          "encryptionEnvelope": "NZCB-v2-PBKDF2-SHA256-AES256GCM",
+          "locale": "bn"
+        },
+        "checksum": "053fbb5b016a599ae5e6c80433e783592cafa85692fc09be1985de66f779a3d4"
+      },
+      "plaintextJson": "{\"schemaVersion\":2,\"app\":\"NIRZOR Clipboard Studio\",\"exportedAt\":1766620800000,\"checksumAlgorithm\":\"SHA-256-JCS-V1\",\"clipCount\":2,\"noteCount\":1,\"tagCount\":2,\"categoryCount\":2,\"clips\":[{\"id\":\"11111111-1111-4111-8111-111111111111\",\"shortCode\":\"CLP-11111\",\"text\":\"বাংলা লেখা 🐟\\n\\\"quoted\\\" path\\\\to\\\\file\\nhttps://example.com/a?b=1\",\"normalizedHash\":\"1d54003a34d8ca9aa6341e0aaeb4fe7a0a0b991fa4143af6425eed00cb4b6502\",\"title\":\"বাংলা লেখা 🐟\",\"tags\":[\"বাংলা\",\"test\"],\"categoryId\":\"link\",\"source\":\"SHARE_INTENT\",\"createdAt\":1766620000000,\"updatedAt\":1766620100000,\"pinned\":true,\"archived\":false,\"sensitivity\":\"NORMAL\",\"syncState\":\"LOCAL_ONLY\",\"expiresAt\":null},{\"id\":\"22222222-2222-4222-8222-222222222222\",\"shortCode\":\"CLP-22222\",\"text\":\"আপনার ওটিপি ৪৮২৯১০ — কাউকে শেয়ার করবেন না\",\"normalizedHash\":\"90a1cf3e78055c31ceb74169f807cbaf11b786b1686c017b7b96a40505e30d5d\",\"title\":null,\"tags\":[\"otp\"],\"categoryId\":\"otp\",\"source\":\"CLIPBOARD\",\"createdAt\":1766620200000,\"updatedAt\":1766620200000,\"pinned\":false,\"archived\":false,\"sensitivity\":\"SENSITIVE\",\"syncState\":\"LOCAL_ONLY\",\"expiresAt\":1766620800000}],\"notes\":[{\"id\":\"33333333-3333-4333-8333-333333333333\",\"title\":\"Test Note / নোট\",\"content\":\"Line 1\\nLine 2\\\\end\",\"tags\":[\"note\",\"বাংলা\"],\"sourceClipId\":\"11111111-1111-4111-8111-111111111111\",\"createdAt\":1766620300000,\"updatedAt\":1766620400000,\"pinned\":false,\"archived\":false,\"expiresAt\":null}],\"tags\":[{\"id\":\"44444444-4444-4444-8444-444444444444\",\"name\":\"বাংলা\",\"colorHex\":\"#0D9488\",\"createdAt\":1766620000000},{\"id\":\"55555555-5555-4555-8555-555555555555\",\"name\":\"otp\",\"colorHex\":\"#DC2626\",\"createdAt\":1766620000000}],\"categories\":[{\"id\":\"link\",\"name\":\"Link\",\"colorHex\":\"#0284C7\",\"createdAt\":0},{\"id\":\"otp\",\"name\":\"OTP\",\"colorHex\":\"#DC2626\",\"createdAt\":0}],\"metadata\":{\"platform\":\"ios-pwa\",\"appVersion\":\"1.0.0\",\"encryptionEnvelope\":\"NZCB-v2-PBKDF2-SHA256-AES256GCM\",\"locale\":\"bn\"},\"checksum\":\"053fbb5b016a599ae5e6c80433e783592cafa85692fc09be1985de66f779a3d4\"}",
+      "nzcbHex": "4e5a43420201000927c0000102030405060708090a0b0c0d0e0f101112131415161718191a1b83c2fe76e67cc2e273d25c918ac414df65930c2b7fe4d10d3980987525ffac5bb2e53651212eca3bc0791f84087b1b61616a5604c10c4d1450341d04153c108cbc59c40635c13db028ca7f2b0b29d7446d8dca4e896b33b5d18a35a3569e48e06cb2d1275bab8fa316cc3304438015c987860c8da69e521909cb6de15ef9f8948544fb5d3e2a8a9bfb353c51aa40dcfc81061bec6a926de9b065796d0d72c41f10007e8071bf289e29fc1c03692f3a29ad8d11a2e4b9e38050c87fbfc696ddc1d08891fc853bfed988c776c2d8d5e02e5225a2546ba573f65efc1c42d1875b42eec8545642ee0db14dec894e859b017929f068962159de17701638e4358ce717597deb2d70d4280d9a7c3d9c157ebbd1de59e474275a1e82c6546a933f6cabda3c042739696296f321fe2f58409ca3b332f06249c735a2e62a42c0bae6b2f94dd2f111408e3d993935e06be25dd09bbcf64af39cca0f42a8cff10a0367423d280e34414761f0b7beedddcf3655f1847dc6931255366426c4796ae79c2acb60291d4423c005e0ce07f95a457313db5ffe71f210065303e5756626f23f763d3a1b152ee7e911a0ac3f3c4a77cee7dbd4cdb2a4c4e02ec908623036facd6ef5cc6eee9e8b09e8c32dee3f91443cb7cf15fc0b562b23d5a8dfa50ce9231da7f4c697e0478f76050823f42db4d26f15f28817541e3b4b8468dc14967554e22146498a5f5c2ade9788572dd9cbbf2623fb6a99707c4b26f52af320baa556a3494c22eddf283519d83dd115471e098c93de030841b20780c408289bd9e8305563c364f9ab345ea59d141c7e8bf646b16bc4870f37550c983d5349710f2c2206d090b64b72edd2230141cc8926b6e4af4ab334a6c30b6c5f60d9be353dfa5692ece1844e77de5e7896ef04f7a3cc176a969c646ba4e281e5e12672875df6ec22ebda238f9fbc82c1ed13f2aa6683fbf7fe6576243b69e6e1453bed88d89ce90446b47cd898c36edf2194179a90afc727a0faf389e5a7b7b06a17c972bf5cfea802ccccefce778b6c0bfccf6ef6ea8b3c4273e5441aa0dbc648fc0777cd0119d8cd619c886dd0090de1d1ee80a4acfd456bd79ec062117344cd70478d99903f6ea8d468fd1e66b9d8626ad1c97f39e16b3bb6b3c08ed4c5fa3b1e623080136d76272421c224e4ed410057979e39579b077b664c9a957b73c53c527fb0ffd7d7be8a19b387a52618b92a97e8691fcfb1b76b59a2b3515bdfdc22a9465e8693417201c9ac9b7acf07f320bc564678cb3a476536ace778223e23c99807ae30ed0ac38639f2798a3a1002df2790c6dd36c2d987b6c872adcdf21436fe011439230153b52a7b24c4aae8512a702af37c9fe8c6f39cf6d16b1db4eba9420374ee81015f2b16a7da3dab355d768ba23fbfacd32c04cfe1e44c6d20cc732ce0673e4dd0b28348b8db3fca51feb5bf63e741ee50acb317bcbead24ba21800ae6ae53e09b33cabcb7e0d08b40bb8d689044c70b8566853afa1c49fdd65ba1e425fbfe908c159c3f7dca06539305e4cb108731c832b98feb413bfcde9156c0722f63af68370a2a307e1b028debb4dd30d43a3fbd02a3af343781ab06fe8f4608d3057caf01ac271632f320ee26269e6c1e5d87ad1afd3eeb2439a57066f6d46d0529e158d31f0744704cbc72c5a067cd3012fdf6f433351bbdd6729f3bfd3bbd40330b94fcc8067236de661c73f43510bc961b40de9b67276451b47dc0b7ff9bb713f5f34c9a424e7e7f5031a956a38537c042ad513abf59ecacc523afe66c10b00a265d89d6ae428298d8166dfefcc2580164f9e9af9177c10ce52e17744c6b2abfacf93bef752e693f5e55eec29f3ff055b1c07aad5072b3e81b7ff0d75a5fad7e6466c7f955959838f114075e7346c18ede04077f1ab87821ce6375c007bc8271e375b2281c7017aa6533c6a61a9ec3cdc99a787a31a8b20ce8a1808533a84b026a304df7e66fc3e3f544d8644392c7c759dc205b86b3c8030738f77557d8cd5ff3cf42cf4ef3e8d933883a48788864c436ee4424db6f415191ce9a596e9be6fcc7c5783ea7f71489b4f44c0a3bc9ace09bcab604b44441fdfb0b3d158553f305a23020146e099e35816633035a02e4b60fa5342c0de731b8c496549af6fdc666068325cf4b4f54e76a3cec297b10657fd8c23a8a889dc30d00e388a3da95a9c196e5d45d1b0bebc32ba2c30afdcd1bad157bd1d21770b3851898c0eea05b00135f2b47df526d3179896f3f4523371bfc6c457d5e7d41c4d84a8a5def08aa6d19765842d135b533fe28a5c3c25eed12ddfa75a80c051bebab4af98c180fdc9567b239e74eb2b25d32a86ff5baa1bdf6388ae10c242f7f4e9da6c92766c77f863e538641f655d2ae11646d88b9308e12144e2f4ecc5bc3ed8710acba86a3c36ab7edec89b63a573d1d30f63fb44ad9eacd1b8716361007b1d1b966af5951947dc8993585a668621f94fa6d68199816f94d75b9b5aef3ae7aaf8159e40e05e13c31372f166669921e3a3ff5e522460b171b6ffb88f3fc7defd04fa606b752a33c5e307e77866c7d6abe3edaceefe8fd746c8593c5a37e015e622019861d72af250ca96cf7171955512620a84232b9f8b70da04a147e65923a9d3dc2498262ae18ba5147f0b51b4bd31d312b559652f44813fa5388350e3f58e8990830d2b2ec3b16ee273917379c366b2e02bfe7b353a6522348a2ca2b5989b11b8ba201524509be85ad252de462b44750d5f540a1ef0fa9f3596bd8fb6ac1337eabe35080259e6560b48060097339fca7b625757ad6bbcf081f463ee60148df58cb084d03ef9e06b04dae5e36ee4d14ab977ea682a99f1ce11b8af52e831c60804da648b7a468878ffd9148006f21e0ac989564c6c7011ea81253ad818dfbe249473b2efa459810105fa23ec1ceb6c9eabeb13a771873ac1df14cbc6d0170a70d61be6a0c24c6f8130c959e37",
+      "nzcbBase64": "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",
+      "byteLength": 2147
+    },
+    "vector2_bengali_passphrase_nfc_nfd_600k": {
+      "description": "Bengali Unicode passphrase verifying NFC normalization (NFC !== NFD raw UTF-8 code points produce identical NZCB v2 ciphertext and tag).",
+      "passphraseNfc": "বাংলা-কোড-ড়-2026!@#",
+      "passphraseNfd": "বাংলা-কোড-ড়-2026!@#",
+      "passphraseNfcUtf8Hex": "e0a6ace0a6bee0a682e0a6b2e0a6be2de0a695e0a78be0a6a12de0a6a1e0a6bc2d32303236214023",
+      "passphraseNfdUtf8Hex": "e0a6ace0a6bee0a682e0a6b2e0a6be2de0a695e0a787e0a6bee0a6a12de0a6a1e0a6bc2d32303236214023",
+      "iterations": 600000,
+      "saltHex": "0102030405060708090a0b0c0d0e0f10",
+      "ivHex": "15161718191a1b1c1d1e1f20",
+      "headerHex": "4e5a43420201000927c00102030405060708090a0b0c0d0e0f1015161718191a1b1c1d1e1f20",
+      "plaintextJson": "{\"schemaVersion\":2,\"clips\":[{\"content\":\"ওটিপি 123456\"}]}",
+      "nzcbHex": "4e5a43420201000927c00102030405060708090a0b0c0d0e0f1015161718191a1b1c1d1e1f203dcec2e3e44844d414711a7dde2379b493a41eb17ff9e5d7a14fbbddd074041e0b352e73501c1c8fc70897b1f3e3035e7fccfc9f3d4aa97d32abfeccea878ebb8d5cc12c73e28ada569569ac83034facafa3",
+      "nzcbBase64": "TlpDQgIBAAknwAECAwQFBgcICQoLDA0ODxAVFhcYGRobHB0eHyA9zsLj5EhE1BRxGn3eI3m0k6QesX/55dehT7vd0HQEHgs1LnNQHByPxwiXsfPjA15/zPyfPUqpfTKr/szqh467jVzBLHPiitpWlWmsgwNPrK+j",
+      "byteLength": 120
+    },
+    "vector2b_java21_bengali_passphrase_600k": {
+      "description": "Cross-runtime 82-byte ciphertext+tag vector (120B total) with Bengali passphrase matching OpenJDK 21 javax.crypto, Node 22 Web Crypto, node:crypto, and Python cryptography.",
+      "passphrase": "বাংলা-Passphrase-2026!@#",
+      "iterations": 600000,
+      "saltHex": "0102030405060708090a0b0c0d0e0f10",
+      "ivHex": "15161718191a1b1c1d1e1f20",
+      "headerHex": "4e5a43420201000927c00102030405060708090a0b0c0d0e0f1015161718191a1b1c1d1e1f20",
+      "plaintextJson": "{\"schemaVersion\":2,\"clips\":[{\"content\":\"ওটিপি 123456\"}]}",
+      "ciphertextAndTagHex": "d25c831367d5accf6514759aeaf828644800311ac0d4a6fa02ba3db1723a9b48ecbaff4402a019b44d41f2ece2c1429363fdf5846e2c7d4054b5bd21032c49e8d1cf7d4d092c7c8619c5cf485215404675c1",
+      "ciphertextAndTagByteLength": 82,
+      "nzcbHex": "4e5a43420201000927c00102030405060708090a0b0c0d0e0f1015161718191a1b1c1d1e1f20d25c831367d5accf6514759aeaf828644800311ac0d4a6fa02ba3db1723a9b48ecbaff4402a019b44d41f2ece2c1429363fdf5846e2c7d4054b5bd21032c49e8d1cf7d4d092c7c8619c5cf485215404675c1",
+      "nzcbBase64": "TlpDQgIBAAknwAECAwQFBgcICQoLDA0ODxAVFhcYGRobHB0eHyDSXIMTZ9Wsz2UUdZrq+ChkSAAxGsDUpvoCuj2xcjqbSOy6/0QCoBm0TUHy7OLBQpNj/fWEbix9QFS1vSEDLEno0c99TQksfIYZxc9IUhVARnXB",
+      "byteLength": 120
+    },
+    "vector3_empty_vault_v2_and_legacy_ref": {
+      "description": "Empty schemaVersion 2 vault payload plus legacy PHASE_04 PR #2 SHA-256(\"[][]\") prefix reference.",
+      "passphrase": "EmptyVaultPass-99",
+      "iterations": 600000,
+      "saltHex": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+      "ivHex": "b0b1b2b3b4b5b6b7b8b9babb",
+      "headerHex": "4e5a43420201000927c0a0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babb",
+      "canonicalJson": "{\"app\":\"NIRZOR Clipboard Studio\",\"categories\":[],\"categoryCount\":0,\"checksumAlgorithm\":\"SHA-256-JCS-V1\",\"clipCount\":0,\"clips\":[],\"exportedAt\":1766620800000,\"metadata\":{\"appVersion\":\"1.0.0\",\"encryptionEnvelope\":\"NZCB-v2-PBKDF2-SHA256-AES256GCM\",\"locale\":\"en\",\"platform\":\"ios-pwa\"},\"noteCount\":0,\"notes\":[],\"schemaVersion\":2,\"tagCount\":0,\"tags\":[]}",
+      "checksum": "01c681b3932e2fe69b3f94480203d8f3315bef5a53a78e2372e639163b8c8277",
+      "payload": {
+        "schemaVersion": 2,
+        "app": "NIRZOR Clipboard Studio",
+        "exportedAt": 1766620800000,
+        "checksumAlgorithm": "SHA-256-JCS-V1",
+        "clipCount": 0,
+        "noteCount": 0,
+        "tagCount": 0,
+        "categoryCount": 0,
+        "clips": [],
+        "notes": [],
+        "tags": [],
+        "categories": [],
+        "metadata": {
+          "platform": "ios-pwa",
+          "appVersion": "1.0.0",
+          "encryptionEnvelope": "NZCB-v2-PBKDF2-SHA256-AES256GCM",
+          "locale": "en"
+        },
+        "checksum": "01c681b3932e2fe69b3f94480203d8f3315bef5a53a78e2372e639163b8c8277"
+      },
+      "plaintextJson": "{\"schemaVersion\":2,\"app\":\"NIRZOR Clipboard Studio\",\"exportedAt\":1766620800000,\"checksumAlgorithm\":\"SHA-256-JCS-V1\",\"clipCount\":0,\"noteCount\":0,\"tagCount\":0,\"categoryCount\":0,\"clips\":[],\"notes\":[],\"tags\":[],\"categories\":[],\"metadata\":{\"platform\":\"ios-pwa\",\"appVersion\":\"1.0.0\",\"encryptionEnvelope\":\"NZCB-v2-PBKDF2-SHA256-AES256GCM\",\"locale\":\"en\"},\"checksum\":\"01c681b3932e2fe69b3f94480203d8f3315bef5a53a78e2372e639163b8c8277\"}",
+      "nzcbHex": "4e5a43420201000927c0a0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbdd324a067e2ad2ab02015247ad13ce29ce60cdde32d0f5b10278fd2eb3a4d92562443d0d776110343b593c851775e0c111133e5eaa50a8ccae8ee5207be1597e52f1e7133f62f3bf574aae86254837ffcb13c103853803de26b86cffa13b75258e3657996ef3f18416be6dcbcd8bde10947fff993e8961660b9f8deb3aae7b174e67975c8ffd1424b0005e26d972b8b777e5fa400ddfea857b061a179b7989ba8439375b3ae313ed98dfd7cf97b6cad0f95b1f4c003f0b3af25286199df968e051a15325d9f9f8661d72182fd35f5c11c96e7edfc5ef71d4e739155fbb7a06246327f5496e28d00d6d755e49e79d75e623247cf78788e151e5fee7458af62d6241cf303d5be4a7b720d4096d4bf5b91f45282ef67c3035e828b96ed2503dd6e62ddefc8af6309a144917c8d627b72e5819a804df7f8412cfb531b52b1adc3dc54de77e09d52337dc033ffe450ce9a35e240a1a58d7febe4f3a827f6233482775fb69fe8ca6eafd7e185db109f0db79a677954d1ca8603693858cde6e191448e107afa65238f897b5591498f2da7da4ecad675fce79a6633c44a049726938c237beb29b28257ff246fbe81fbd0b01f388a083790fbcfcda63",
+      "nzcbBase64": "TlpDQgIBAAknwKChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5urvdMkoGfirSqwIBUketE84pzmDN3jLQ9bECeP0us6TZJWJEPQ13YRA0O1k8hRd14MEREz5eqlCozK6O5SB74Vl+UvHnEz9i879XSq6GJUg3/8sTwQOFOAPeJrhs/6E7dSWONleZbvPxhBa+bcvNi94QlH//mT6JYWYLn43rOq57F05nl1yP/RQksABeJtlyuLd35fpADd/qhXsGGhebeYm6hDk3WzrjE+2Y39fPl7bK0PlbH0wAPws68lKGGZ35aOBRoVMl2fn4Zh1yGC/TX1wRyW5+38XvcdTnORVfu3oGJGMn9UluKNANbXVeSeeddeYjJHz3h4jhUeX+50WK9i1iQc8wPVvkp7cg1AltS/W5H0UoLvZ8MDXoKLlu0lA91uYt3vyK9jCaFEkXyNYnty5YGagE33+EEs+1MbUrGtw9xU3nfgnVIzfcAz/+RQzpo14kChpY1/6+TzqCf2IzSCd1+2n+jKbq/X4YXbEJ8Nt5pneVTRyoYDaThYzebhkUSOEHr6ZSOPiXtVkUmPLafaTsrWdfznmmYzxEoElyaTjCN76ymyglf/JG++gfvQsB84igg3kPvPzaYw==",
+      "byteLength": 478,
+      "legacyV1EmptyArraySha256Full": "821bf06b4dcb406ea508a4a992eadc22f29850cd208ba24aea7c29148de8ccf1",
+      "legacyV1EmptyArrayChecksum16": "821bf06b4dcb406e"
+    },
+    "vector4_key_order_equivalence": {
+      "description": "Objects with reordered keys produce identical canonicalJson and SHA-256-JCS-V1 checksum (with unescaped forward slash and raw UTF-8 Bengali).",
+      "inputA": {
+        "schemaVersion": 2,
+        "z": 1,
+        "a": "https://example.com/a?b=1",
+        "bn": "বাংলা",
+        "nested": {
+          "b": true,
+          "a": null,
+          "c": [
+            3,
+            2,
+            1
+          ]
+        }
+      },
+      "inputB": {
+        "nested": {
+          "c": [
+            3,
+            2,
+            1
+          ],
+          "a": null,
+          "b": true
+        },
+        "bn": "বাংলা",
+        "a": "https://example.com/a?b=1",
+        "z": 1,
+        "schemaVersion": 2
+      },
+      "canonicalJson": "{\"a\":\"https://example.com/a?b=1\",\"bn\":\"বাংলা\",\"nested\":{\"a\":null,\"b\":true,\"c\":[3,2,1]},\"schemaVersion\":2,\"z\":1}",
+      "checksum": "5ff202ffbe1a95e42dcb719752d84bfd37dc5044a0c9336f45485aae2f2f34fd"
+    }
+  }
+}
